@@ -1,5 +1,5 @@
 const PREFIX='tokyov-offline::'+self.registration.scope+'::';
-const CURRENT=PREFIX+'stage19-1-v1';
+const CURRENT=PREFIX+'stage19-3-v1';
 const base=self.registration.scope;
 const names=['index.html','game-1.bin','game-2.bin','game-3.bin','game-4.bin','manifest.webmanifest','icon-192.png','icon-512.png'];
 const urls=names.map(n=>new URL(n,base).href);
